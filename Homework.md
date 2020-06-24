@@ -37,4 +37,24 @@ delete된 후 table
 ![](https://user-images.githubusercontent.com/52397398/85528626-1d603900-b647-11ea-94af-5b4a640106b8.JPG)
 ![](https://user-images.githubusercontent.com/52397398/85528622-1cc7a280-b647-11ea-86ff-6fc3989a57b8.JPG)
 
+mapping의 모든 정보
+![](https://user-images.githubusercontent.com/52397398/85609702-4dccc500-b691-11ea-8739-4a73eb630249.JPG)
+
+> getProductById()
+![](https://user-images.githubusercontent.com/52397398/85609719-51f8e280-b691-11ea-8fd8-9e9018c6a491.JPG)
+
+> getAllProducts()
+![](https://user-images.githubusercontent.com/52397398/85609726-532a0f80-b691-11ea-824e-f9868275273d.JPG)
+
+> updateProduct()
+![](https://user-images.githubusercontent.com/52397398/85609732-53c2a600-b691-11ea-83da-133119b66ea2.JPG)
+
+> deleteProduct()
+![](https://user-images.githubusercontent.com/52397398/85609720-51f8e280-b691-11ea-8f36-bf124a0eebba.JPG)
+
+> findByCategory()
+![](https://user-images.githubusercontent.com/52397398/85609722-52917900-b691-11ea-81c3-f1205edd5cea.JPG)
+
+> postProduct()
+![](https://user-images.githubusercontent.com/52397398/85609729-532a0f80-b691-11ea-9c28-3969f1a43d17.JPG)
 

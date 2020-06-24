@@ -17,4 +17,4 @@ product table
 ![](https://user-images.githubusercontent.com/52397398/85528619-1b967580-b647-11ea-8c9d-b4aa23ba619d.png)
 
 Get details of products with id = N:
-
+![](https://user-images.githubusercontent.com/52397398/85528634-1f29fc80-b647-11ea-995e-cc7aaa61cc37.JPG)

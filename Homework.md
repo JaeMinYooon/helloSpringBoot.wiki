@@ -35,7 +35,6 @@ delete된 후 table
 
 ### Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
 ![](https://user-images.githubusercontent.com/52397398/85528626-1d603900-b647-11ea-94af-5b4a640106b8.JPG)
-![](https://user-images.githubusercontent.com/52397398/85528624-1cc7a280-b647-11ea-8bf9-7fddc86f0ebe.JPG)
 ![](https://user-images.githubusercontent.com/52397398/85528622-1cc7a280-b647-11ea-86ff-6fc3989a57b8.JPG)
 
 

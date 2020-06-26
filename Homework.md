@@ -1,8 +1,17 @@
 
 Welcome to the jaemin wiki!
 
-### API method
 ***
+### 조건
+![](https://user-images.githubusercontent.com/52397398/85826974-35a79380-b7c0-11ea-8b05-30cc9bb0cdd4.JPG)
+![](https://user-images.githubusercontent.com/52397398/85826981-37715700-b7c0-11ea-8f3c-8bdb80abea26.JPG)
+
+
+***
+### Main URL: http://localhost:9090/api/v1/ 
+![](https://user-images.githubusercontent.com/52397398/85826982-3809ed80-b7c0-11ea-9ac2-4be213f0b5dc.JPG)
+***
+### API method
 1. Create/Add(POST):create new product
 ![](https://user-images.githubusercontent.com/52397398/85528643-20f3c000-b647-11ea-903a-4b854137ee07.JPG)
 
@@ -32,7 +41,6 @@ delete된 후 table
 
 
 ***
-
 ### Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
 ![](https://user-images.githubusercontent.com/52397398/85528626-1d603900-b647-11ea-94af-5b4a640106b8.JPG)
 ![](https://user-images.githubusercontent.com/52397398/85528622-1cc7a280-b647-11ea-86ff-6fc3989a57b8.JPG)
